@@ -1,0 +1,77 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "autoname": "field:room_name",
+    "creation": "2026-03-06 17:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "room_name",
+        "capacity",
+        "column_break_1",
+        "floor",
+        "building",
+        "section_break_1",
+        "equipment"
+    ],
+    "fields": [
+        {
+            "fieldname": "room_name",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Room Name",
+            "reqd": 1
+        },
+        {
+            "fieldname": "capacity",
+            "fieldtype": "Int",
+            "in_list_view": 1,
+            "label": "Capacity (Persons)"
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "floor",
+            "fieldtype": "Data",
+            "label": "Floor"
+        },
+        {
+            "fieldname": "building",
+            "fieldtype": "Data",
+            "label": "Building"
+        },
+        {
+            "fieldname": "section_break_1",
+            "fieldtype": "Section Break",
+            "label": "Equipment"
+        },
+        {
+            "fieldname": "equipment",
+            "fieldtype": "Small Text",
+            "label": "Equipment / Facilities"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-06 17:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "Meeting Room",
+    "naming_rule": "By fieldname",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "write": 1
+        }
+    ],
+    "sort_field": "room_name",
+    "sort_order": "ASC",
+    "states": [],
+    "track_changes": 0
+}

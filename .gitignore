@@ -1,0 +1,13 @@
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.project
+.pydevproject
+.settings
+node_modules/
+.DS_Store
+.bench/
+.git/
+*.swp
+*.swo

@@ -1,0 +1,332 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "OUT-LTR-.YYYY.-.#####",
+ "creation": "2026-03-06 17:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "subject",
+  "workflow_state",
+  "cb_status_out",
+  "content_section",
+  "content",
+  "cb_0",
+  "date",
+  "due_date",
+  "cb_1",
+  "priority",
+  "sender_section",
+  "sender_department",
+  "cb_sender_out",
+  "sender_manager",
+  "recipient_section",
+  "recipient_type",
+  "rec_full_name",
+  "rec_id_number",
+  "cb_rec_indv_1",
+  "rec_position",
+  "rec_department_name",
+  "cb_rec_indv_2",
+  "rec_phone",
+  "rec_email",
+  "rec_company_name",
+  "rec_company_cr_number",
+  "rec_company_address",
+  "cb_rec_comp_1",
+  "rec_company_contact",
+  "rec_company_phone",
+  "rec_company_email",
+  "rec_cbl_department",
+  "rec_cbl_reference",
+  "cb_rec_cbl_1",
+  "rec_cbl_signatory",
+  "rec_cbl_position",
+  "rec_internal_dept",
+  "cb_rec_int_1",
+  "rec_internal_manager",
+  "attachment_section",
+  "attachment",
+  "attachment_2",
+  "attachment_3"
+ ],
+ "fields": [
+  {
+   "default": "Today",
+   "fieldname": "date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0645\u0631\u0627\u0633\u0644\u0629",
+   "reqd": 1
+  },
+  {
+   "fieldname": "subject",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u0627\u0644\u0645\u0648\u0636\u0648\u0639",
+   "reqd": 1
+  },
+  {
+   "default": "\u0639\u0627\u062f\u064a",
+   "fieldname": "priority",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "\u0627\u0644\u0623\u0648\u0644\u0648\u064a\u0629",
+   "options": "\u0639\u0627\u062f\u064a\n\u0639\u0627\u062c\u0644\n\u0633\u0631\u064a"
+  },
+  {
+   "default": "\u0645\u0633\u0648\u062f\u0629",
+   "fieldname": "workflow_state",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "\u0627\u0644\u062d\u0627\u0644\u0629",
+   "options": "\u0645\u0633\u0648\u062f\u0629\n\u0628\u0627\u0646\u062a\u0638\u0627\u0631 \u0645\u0648\u0627\u0641\u0642\u0629 \u0627\u0644\u0645\u062f\u064a\u0631\n\u0645\u0639\u062a\u0645\u062f\n\u0645\u064f\u0631\u0633\u0644\n\u0645\u0631\u0641\u0648\u0636"
+  },
+  {
+   "fieldname": "content",
+   "fieldtype": "Text Editor",
+   "label": "\u0646\u0635 \u0627\u0644\u0645\u0631\u0627\u0633\u0644\u0629"
+  },
+  {
+   "fieldname": "cb_status_out",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "content_section",
+   "fieldtype": "Section Break",
+   "label": "\u0627\u0644\u0645\u062d\u062a\u0648\u0649"
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0627\u0633\u062a\u062d\u0642\u0627\u0642"
+  },
+  {
+   "fieldname": "sender_section",
+   "fieldtype": "Section Break",
+   "label": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u0645\u0631\u0633\u0644"
+  },
+  {
+   "fieldname": "sender_department",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u0631\u0633\u0644\u0629",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_sender_out",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sender_manager",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u0624\u0648\u0644 / \u0627\u0644\u0645\u062f\u064a\u0631"
+  },
+  {
+   "fieldname": "recipient_section",
+   "fieldtype": "Section Break",
+   "label": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u0645\u0633\u062a\u0644\u0645 \u0648\u0627\u0644\u062a\u0648\u062c\u064a\u0647"
+  },
+  {
+   "default": "\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a",
+   "fieldname": "recipient_type",
+   "fieldtype": "Select",
+   "label": "\u062a\u0635\u0646\u064a\u0641 \u0627\u0644\u0645\u0633\u062a\u0644\u0645",
+   "options": "\u0641\u0631\u062f\n\u0634\u0631\u0643\u0629\n\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a\n\u0625\u062f\u0627\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629",
+   "reqd": 1
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_full_name",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0627\u0633\u0645 \u0627\u0644\u0643\u0627\u0645\u0644",
+   "mandatory_depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_id_number",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0627\u0644\u0647\u0648\u064a\u0629"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_position",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0645\u0646\u0635\u0628 / \u0627\u0644\u0648\u0638\u064a\u0641\u0629"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_department_name",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u062c\u0647\u0629 / \u0627\u0644\u0642\u0633\u0645"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_email",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a",
+   "options": "Email"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "rec_phone",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0627\u0644\u0647\u0627\u062a\u0641"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_name",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0634\u0631\u0643\u0629",
+   "mandatory_depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_cr_number",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0627\u0644\u0633\u062c\u0644 \u0627\u0644\u062a\u062c\u0627\u0631\u064a"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_address",
+   "fieldtype": "Small Text",
+   "label": "\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0634\u0631\u0643\u0629"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_contact",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u0624\u0648\u0644 / \u062c\u0647\u0629 \u0627\u0644\u0627\u062a\u0635\u0627\u0644"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_email",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0644\u0644\u0634\u0631\u0643\u0629",
+   "options": "Email"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "rec_company_phone",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0647\u0627\u062a\u0641 \u0627\u0644\u0634\u0631\u0643\u0629"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'",
+   "fieldname": "rec_cbl_department",
+   "fieldtype": "Data",
+   "label": "\u0627\u0644\u0625\u062f\u0627\u0631\u0629 / \u0627\u0644\u0642\u0633\u0645",
+   "mandatory_depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'",
+   "fieldname": "rec_cbl_reference",
+   "fieldtype": "Data",
+   "label": "\u0631\u0642\u0645 \u0627\u0644\u0645\u0631\u062c\u0639 \u0645\u0646 \u0627\u0644\u0645\u0631\u0643\u0632\u064a"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'",
+   "fieldname": "rec_cbl_signatory",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0645\u0648\u0642\u0639"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'",
+   "fieldname": "rec_cbl_position",
+   "fieldtype": "Data",
+   "label": "\u0645\u0646\u0635\u0628 \u0627\u0644\u0645\u0648\u0642\u0639"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0625\u062f\u0627\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629'",
+   "fieldname": "rec_internal_dept",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u0633\u062a\u0644\u0645\u0629",
+   "mandatory_depends_on": "eval:doc.recipient_type=='\u0625\u062f\u0627\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629'"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0625\u062f\u0627\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629'",
+   "fieldname": "rec_internal_manager",
+   "fieldtype": "Data",
+   "label": "\u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u0624\u0648\u0644 / \u0627\u0644\u0645\u062f\u064a\u0631"
+  },
+  {
+   "fieldname": "attachment_section",
+   "fieldtype": "Section Break",
+   "label": "\u0627\u0644\u0645\u0631\u0641\u0642\u0627\u062a"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "cb_rec_indv_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0641\u0631\u062f'",
+   "fieldname": "cb_rec_indv_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0634\u0631\u0643\u0629'",
+   "fieldname": "cb_rec_comp_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0645\u0635\u0631\u0641 \u0644\u064a\u0628\u064a\u0627 \u0627\u0644\u0645\u0631\u0643\u0632\u064a'",
+   "fieldname": "cb_rec_cbl_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.recipient_type=='\u0625\u062f\u0627\u0631\u0629 \u062f\u0627\u062e\u0644\u064a\u0629'",
+   "fieldname": "cb_rec_int_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachment_3",
+   "fieldtype": "Attach",
+   "label": "\u0627\u0644\u0645\u0631\u0641\u0642 \u0627\u0644\u062b\u0627\u0644\u062b"
+  },
+  {
+   "fieldname": "cb_0",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "attachment",
+   "fieldtype": "Attach",
+   "label": "\u0627\u0644\u0645\u0631\u0641\u0642 \u0627\u0644\u0623\u0648\u0644"
+  },
+  {
+   "fieldname": "attachment_2",
+   "fieldtype": "Attach",
+   "label": "\u0627\u0644\u0645\u0631\u0641\u0642 \u0627\u0644\u062b\u0627\u0646\u064a"
+  }
+ ],
+ "links": [],
+ "modified": "2026-03-18 13:50:08.236513",
+ "modified_by": "Administrator",
+ "module": "Office Manager",
+ "name": "Outgoing Letter",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "date",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

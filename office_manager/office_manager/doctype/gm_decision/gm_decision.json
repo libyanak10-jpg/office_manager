@@ -1,0 +1,196 @@
+{
+    "actions": [],
+    "allow_rename": 1,
+    "autoname": "GM-DEC-.YYYY.-.#####",
+    "creation": "2026-03-18 11:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "decision_title",
+        "status",
+        "cb_top",
+        "date",
+        "due_date",
+        "cb_top2",
+        "priority",
+        "section_details",
+        "description",
+        "cb_details",
+        "responsible_person",
+        "responsible_department",
+        "completion_date",
+        "section_links",
+        "linked_incoming_letter",
+        "linked_outgoing_letter",
+        "section_followup",
+        "followup_notes",
+        "completion_percentage",
+        "section_attachments",
+        "attachment"
+    ],
+    "fields": [
+        {
+            "fieldname": "decision_title",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "عنوان القرار",
+            "reqd": 1,
+            "bold": 1
+        },
+        {
+            "default": "معلق",
+            "fieldname": "status",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "الحالة",
+            "options": "معلق\nقيد التنفيذ\nمنجز\nملغي",
+            "search_index": 1
+        },
+        {
+            "fieldname": "cb_top",
+            "fieldtype": "Column Break"
+        },
+        {
+            "default": "Today",
+            "fieldname": "date",
+            "fieldtype": "Date",
+            "in_list_view": 1,
+            "label": "تاريخ القرار",
+            "reqd": 1
+        },
+        {
+            "fieldname": "due_date",
+            "fieldtype": "Date",
+            "in_list_view": 1,
+            "label": "تاريخ الاستحقاق"
+        },
+        {
+            "fieldname": "cb_top2",
+            "fieldtype": "Column Break"
+        },
+        {
+            "default": "عادي",
+            "fieldname": "priority",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "الأولوية",
+            "options": "عادي\nعاجل\nسري"
+        },
+        {
+            "fieldname": "section_details",
+            "fieldtype": "Section Break",
+            "label": "تفاصيل القرار"
+        },
+        {
+            "fieldname": "description",
+            "fieldtype": "Text Editor",
+            "label": "نص القرار"
+        },
+        {
+            "fieldname": "cb_details",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "responsible_person",
+            "fieldtype": "Data",
+            "label": "المسؤول عن التنفيذ"
+        },
+        {
+            "fieldname": "responsible_department",
+            "fieldtype": "Data",
+            "label": "الإدارة المنفذة"
+        },
+        {
+            "fieldname": "completion_date",
+            "fieldtype": "Date",
+            "label": "تاريخ الإنجاز الفعلي",
+            "depends_on": "eval:doc.status=='منجز'"
+        },
+        {
+            "fieldname": "section_links",
+            "fieldtype": "Section Break",
+            "label": "المراسلات المرتبطة"
+        },
+        {
+            "fieldname": "linked_incoming_letter",
+            "fieldtype": "Link",
+            "label": "خطاب وارد مرتبط",
+            "options": "Incoming Letter"
+        },
+        {
+            "fieldname": "linked_outgoing_letter",
+            "fieldtype": "Link",
+            "label": "خطاب صادر مرتبط",
+            "options": "Outgoing Letter"
+        },
+        {
+            "fieldname": "section_followup",
+            "fieldtype": "Section Break",
+            "label": "المتابعة والإنجاز"
+        },
+        {
+            "fieldname": "followup_notes",
+            "fieldtype": "Text Editor",
+            "label": "ملاحظات المتابعة"
+        },
+        {
+            "fieldname": "completion_percentage",
+            "fieldtype": "Percent",
+            "label": "نسبة الإنجاز",
+            "default": "0"
+        },
+        {
+            "fieldname": "section_attachments",
+            "fieldtype": "Section Break",
+            "label": "المرفقات"
+        },
+        {
+            "fieldname": "attachment",
+            "fieldtype": "Attach",
+            "label": "مرفق"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-18 11:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "GM Decision",
+    "naming_rule": "Expression",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "export": 1,
+            "print": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "share": 1,
+            "write": 1
+        }
+    ],
+    "sort_field": "date",
+    "sort_order": "DESC",
+    "states": [
+        {
+            "color": "Yellow",
+            "title": "معلق"
+        },
+        {
+            "color": "Blue",
+            "title": "قيد التنفيذ"
+        },
+        {
+            "color": "Green",
+            "title": "منجز"
+        },
+        {
+            "color": "Gray",
+            "title": "ملغي"
+        }
+    ],
+    "title_field": "decision_title",
+    "track_changes": 1
+}

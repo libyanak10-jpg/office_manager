@@ -1,0 +1,73 @@
+{
+    "app": "office_manager",
+    "creation": "2026-03-18 13:50:00",
+    "docstatus": 0,
+    "doctype": "Workspace Sidebar",
+    "header_icon": "mail",
+    "idx": 0,
+    "items": [
+        {
+            "icon": "home",
+            "label": "لوحة التحكم",
+            "link_to": "office-dashboard",
+            "link_type": "Page",
+            "type": "Link"
+        },
+        {
+            "icon": "mail",
+            "label": "البريد الوارد",
+            "link_to": "Incoming Letter",
+            "link_type": "DocType",
+            "type": "Link"
+        },
+        {
+            "icon": "send",
+            "label": "البريد الصادر",
+            "link_to": "Outgoing Letter",
+            "link_type": "DocType",
+            "type": "Link"
+        },
+        {
+            "icon": "inbox",
+            "label": "المراسلات الداخلية",
+            "link_to": "Internal Letter",
+            "link_type": "DocType",
+            "type": "Link"
+        },
+        {
+            "icon": "note",
+            "label": "قرارات المدير العام",
+            "link_to": "GM Decision",
+            "link_type": "DocType",
+            "type": "Link"
+        },
+        {
+            "icon": "report",
+            "label": "متابعة القرارات",
+            "link_to": "GM Decision Followup",
+            "link_type": "Report",
+            "type": "Link"
+        },
+        {
+            "icon": "users",
+            "label": "الاجتماعات",
+            "link_to": "Meeting",
+            "link_type": "DocType",
+            "type": "Link"
+        },
+        {
+            "icon": "calendar",
+            "label": "حجوزات القاعات",
+            "link_to": "Room Booking",
+            "link_type": "DocType",
+            "type": "Link"
+        }
+    ],
+    "modified": "2026-03-18 13:50:00",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "Office Manager Sidebar",
+    "owner": "Administrator",
+    "standard": 1,
+    "title": "مكتب الإدارة"
+}

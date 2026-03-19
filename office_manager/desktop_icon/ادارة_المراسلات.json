@@ -1,0 +1,20 @@
+{
+ "app": "office_manager",
+ "bg_color": "blue",
+ "creation": "2026-03-18 14:28:21.550874",
+ "docstatus": 0,
+ "doctype": "Desktop Icon",
+ "hidden": 0,
+ "icon_type": "App",
+ "idx": 0,
+ "label": "\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u0631\u0627\u0633\u0644\u0627\u062a",
+ "link_to": "Office Manager",
+ "link_type": "Workspace Sidebar",
+ "modified": "2026-03-18 14:28:21.550874",
+ "modified_by": "Administrator",
+ "name": "\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u0631\u0627\u0633\u0644\u0627\u062a",
+ "owner": "Administrator",
+ "restrict_removal": 0,
+ "roles": [],
+ "standard": 1
+}

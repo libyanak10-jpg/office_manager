@@ -1,0 +1,53 @@
+/* Core Frappe Grid Shaking Fix */
+
+/* 
+ * Issue: The table row shakes when the mouse enters the row or action buttons.
+ * Cause: Subtle changes in padding, borders, or layout transitions in the core UI.
+ * Fix: Aggressively lock the heights, borders, and margins of the grid rows and their action buttons.
+ */
+
+.grid-row,
+.grid-row .data-row,
+.grid-row .data-row .col,
+.grid-body .row-check {
+    box-sizing: border-box !important;
+    min-height: 48px !important;
+    height: 48px !important;
+    transition: none !important;
+    /* Disable all transitions that could cause layout shifts */
+}
+
+/* Fix subtle jumping caused by Frappe appending/removing borders on hover */
+.grid-row,
+.grid-row.grid-row-open {
+    /* Base state MUST have a border to prevent 1px height jump on hover */
+    border-bottom: 1px solid transparent !important;
+    margin-bottom: 0 !important;
+}
+
+.grid-row:hover {
+    /* Hover state only changes color, NOT dimension */
+    border-bottom: 1px solid var(--border-color, #d1d8dd) !important;
+}
+
+/* Force action buttons (pencil, etc) to have zero layout impact */
+.row-actions {
+    position: absolute !important;
+    right: 15px !important;
+    /* Pin to right to prevent horizontal push */
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    background-color: var(--fg-color, #fff) !important;
+    z-index: 10 !important;
+}
+
+.row-actions .btn,
+.btn-open-row {
+    margin: 0 !important;
+    padding: 2px 4px !important;
+    height: 24px !important;
+    line-height: 20px !important;
+    box-shadow: none !important;
+    transition: none !important;
+    border: 1px solid transparent !important;
+}

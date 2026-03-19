@@ -1,0 +1,92 @@
+{
+    "actions": [],
+    "allow_rename": 0,
+    "autoname": "BOOK-.YYYY.-.#####",
+    "creation": "2026-03-06 17:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "room",
+        "booked_by",
+        "purpose",
+        "column_break_1",
+        "from_datetime",
+        "to_datetime",
+        "section_break_1",
+        "notes"
+    ],
+    "fields": [
+        {
+            "fieldname": "room",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Room",
+            "options": "Meeting Room",
+            "reqd": 1
+        },
+        {
+            "fieldname": "booked_by",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Booked By",
+            "options": "User",
+            "reqd": 1
+        },
+        {
+            "fieldname": "purpose",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Purpose"
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "fieldname": "from_datetime",
+            "fieldtype": "Datetime",
+            "in_list_view": 1,
+            "label": "From",
+            "reqd": 1
+        },
+        {
+            "fieldname": "to_datetime",
+            "fieldtype": "Datetime",
+            "in_list_view": 1,
+            "label": "To",
+            "reqd": 1
+        },
+        {
+            "fieldname": "section_break_1",
+            "fieldtype": "Section Break",
+            "label": "Notes"
+        },
+        {
+            "fieldname": "notes",
+            "fieldtype": "Small Text",
+            "label": "Notes"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-06 17:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "Room Booking",
+    "naming_rule": "Expression",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "email": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "write": 1
+        }
+    ],
+    "sort_field": "from_datetime",
+    "sort_order": "DESC",
+    "states": [],
+    "track_changes": 1
+}

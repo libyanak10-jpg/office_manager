@@ -1,0 +1,20 @@
+{
+    "content": "<div class=\"office-services-container\"></div>",
+    "creation": "2026-03-18 14:15:00",
+    "docstatus": 0,
+    "doctype": "Page",
+    "idx": 0,
+    "modified": "2026-03-18 14:15:00",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "office-services",
+    "owner": "Administrator",
+    "page_name": "office-services",
+    "roles": [
+        {
+            "role": "System Manager"
+        }
+    ],
+    "standard": "Yes",
+    "title": "الخدمات المكتبية"
+}

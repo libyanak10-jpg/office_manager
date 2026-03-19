@@ -1,0 +1,63 @@
+:root {
+    --om-primary: #3e3027;
+    /* Coffee */
+    --om-secondary: #e67e22;
+    /* Amber */
+    --om-glass-bg: rgba(255, 255, 255, 0.45);
+    --om-glass-border: rgba(255, 255, 255, 0.6);
+    --om-shadow-soft: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+    --om-font: 'Cairo', 'Inter', sans-serif;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;600;700;800&display=swap');
+
+body {
+    background-color: #fdfcfb !important;
+    /* Soft warm background */
+    font-family: var(--om-font) !important;
+}
+
+/* Glassmorphism Card Utility */
+.om-glass {
+    background: var(--om-glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 20px;
+    border: 1px solid var(--om-glass-border);
+    box-shadow: var(--om-shadow-soft);
+}
+
+/* Interaction Effects */
+.om-card-hover {
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.om-card-hover:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 15px 45px rgba(62, 48, 39, 0.1);
+    background: rgba(255, 255, 255, 0.7);
+    border-color: var(--om-secondary);
+}
+
+/* Entrance Animations */
+.animate-in {
+    opacity: 0;
+    transform: translateY(15px);
+    animation: omFadeIn 0.8s cubic-bezier(0.19, 1, 0.22, 1) forwards;
+}
+
+@keyframes omFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Modern Pill styles for Matrix */
+.om-pill {
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}

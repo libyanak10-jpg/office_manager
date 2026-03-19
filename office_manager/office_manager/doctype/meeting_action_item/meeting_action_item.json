@@ -1,0 +1,84 @@
+{
+    "actions": [],
+    "allow_rename": 0,
+    "autoname": "ACT-.YYYY.-.#####",
+    "creation": "2026-03-06 17:00:00.000000",
+    "doctype": "DocType",
+    "engine": "InnoDB",
+    "field_order": [
+        "title",
+        "meeting",
+        "assigned_to",
+        "due_date",
+        "column_break_1",
+        "status",
+        "notes"
+    ],
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "in_list_view": 1,
+            "label": "Action Item",
+            "reqd": 1
+        },
+        {
+            "fieldname": "meeting",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Meeting",
+            "options": "Meeting"
+        },
+        {
+            "fieldname": "assigned_to",
+            "fieldtype": "Link",
+            "in_list_view": 1,
+            "label": "Assigned To",
+            "options": "User"
+        },
+        {
+            "fieldname": "due_date",
+            "fieldtype": "Date",
+            "in_list_view": 1,
+            "label": "Due Date"
+        },
+        {
+            "fieldname": "column_break_1",
+            "fieldtype": "Column Break"
+        },
+        {
+            "default": "Open",
+            "fieldname": "status",
+            "fieldtype": "Select",
+            "in_list_view": 1,
+            "label": "Status",
+            "options": "Open\nIn Progress\nCompleted"
+        },
+        {
+            "fieldname": "notes",
+            "fieldtype": "Small Text",
+            "label": "Notes"
+        }
+    ],
+    "links": [],
+    "modified": "2026-03-06 17:00:00.000000",
+    "modified_by": "Administrator",
+    "module": "Office Manager",
+    "name": "Meeting Action Item",
+    "naming_rule": "Expression",
+    "owner": "Administrator",
+    "permissions": [
+        {
+            "create": 1,
+            "delete": 1,
+            "read": 1,
+            "report": 1,
+            "role": "System Manager",
+            "write": 1
+        }
+    ],
+    "sort_field": "due_date",
+    "sort_order": "ASC",
+    "states": [],
+    "track_changes": 1
+}

@@ -1,0 +1,116 @@
+{
+ "app": "office_manager",
+ "charts": [],
+ "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Office Management\",\"col\":12}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Office Dashboard\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Incoming Letter\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Outgoing Letter\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Internal Letter\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"GM Decision\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Meeting\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Room Booking\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Meeting Action Item\",\"col\":3}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0645\u062a\u0627\u0628\u0639\u0629 \u0642\u0631\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u062f\u064a\u0631 \u0627\u0644\u0639\u0627\u0645\",\"col\":3}}]",
+ "creation": "2026-03-06 17:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "mail",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Office Manager",
+ "links": [],
+ "modified": "2026-03-18 13:50:08.733593",
+ "modified_by": "Administrator",
+ "module": "Office Manager",
+ "name": "Office Manager",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "restrict_to_domain": "",
+ "roles": [],
+ "sequence_id": 9.0,
+ "shortcuts": [
+  {
+   "color": "Orange",
+   "icon": "home",
+   "label": "Office Dashboard",
+   "link_to": "office-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "format": "{} New",
+   "icon": "mail",
+   "label": "Incoming Letter",
+   "link_to": "Incoming Letter",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "format": "{} New",
+   "icon": "send",
+   "label": "Outgoing Letter",
+   "link_to": "Outgoing Letter",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "format": "{} New",
+   "icon": "inbox",
+   "label": "Internal Letter",
+   "link_to": "Internal Letter",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "format": "{} Pending",
+   "icon": "note",
+   "label": "GM Decision",
+   "link_to": "GM Decision",
+   "stats_filter": "{\"status\": [\"in\", [\"\u0645\u0639\u0644\u0642\", \"\u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630\"]]}",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "format": "{} Scheduled",
+   "icon": "users",
+   "label": "Meeting",
+   "link_to": "Meeting",
+   "stats_filter": "{\"status\": \"Scheduled\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Yellow",
+   "format": "{} Today",
+   "icon": "calendar",
+   "label": "Room Booking",
+   "link_to": "Room Booking",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Gray",
+   "icon": "home",
+   "label": "Meeting Room",
+   "link_to": "Meeting Room",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "format": "{} Open",
+   "icon": "check-circle",
+   "label": "Meeting Action Item",
+   "link_to": "Meeting Action Item",
+   "stats_filter": "{\"status\": \"Open\"}",
+   "type": "DocType"
+  },
+  {
+   "color": "Blue",
+   "icon": "report",
+   "label": "\u0645\u062a\u0627\u0628\u0639\u0629 \u0642\u0631\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u062f\u064a\u0631 \u0627\u0644\u0639\u0627\u0645",
+   "link_to": "GM Decision Followup",
+   "report_ref_doctype": "GM Decision",
+   "type": "Report"
+  }
+ ],
+ "title": "Office Manager",
+ "type": "Workspace"
+}
